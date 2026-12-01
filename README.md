@@ -4,6 +4,8 @@ Proyecto individual de Programación VI de la Universidad del Norte (UniNorte). 
 
 Autor · Gabriel ([gabriell-e](https://github.com/gabriell-e)).
 
+[Release de Android v1.0.0](https://github.com/gabriell-e/habitflow/releases/tag/v1.0.0) · [Descargar APK de debug](https://github.com/gabriell-e/habitflow/releases/download/v1.0.0/HabitFlow-v1.0.0-debug.apk)
+
 En la pestaña **Hábitos** puedes filtrar por estado, crear hábitos, activarlos con el interruptor y usar el menú de cada tarjeta para editar o eliminar. El formulario admite hábitos de sí o no, cantidad o duración, con frecuencia diaria, por días específicos o por veces a la semana. También puedes añadir una descripción y elegir el color y el icono. Al eliminar un hábito se conservan sus registros.
 
 En **Hoy** puedes completar y deshacer hábitos de sí o no, sumar o corregir cantidades y registrar duraciones manualmente. Los registros se guardan por hábito y fecha local. En **Progreso** puedes consultar el cumplimiento semanal o mensual, las rachas, el calendario y el historial, con un filtro por hábito.
@@ -11,19 +13,49 @@ En **Hoy** puedes completar y deshacer hábitos de sí o no, sumar o corregir ca
 En la primera ejecución la aplicación carga ejemplos desde `src/assets/data/habits.json`. Los cambios se guardan en `localStorage` y se conservan al recargar en el mismo navegador y origen.
 Si la carga falla, el botón **Reintentar** vuelve a leer el almacenamiento y, si está vacío, solicita los ejemplos. Si hay datos guardados pero inválidos, se muestra un aviso y se conserva el contenido.
 
-### Capturas
+## Capturas
 
-El botón **Apariencia** de la cabecera permite elegir Sistema, Claro u Oscuro. Sistema sigue la preferencia del equipo. La selección se guarda en el navegador. Las capturas usan datos de ejemplo.
+Las capturas muestran datos de ejemplo. La opción **Apariencia** permite elegir Sistema, Claro u Oscuro y guarda la preferencia en el navegador.
 
-| Vista | Claro | Oscuro |
-|---|---|---|
-| Hoy · móvil | [Ver](docs/screenshots/hoy-claro-390.png) | [Ver](docs/screenshots/hoy-oscuro-390.png) |
-| Hábitos · móvil | [Ver](docs/screenshots/habitos-claro-390.png) | [Ver](docs/screenshots/habitos-oscuro-390.png) |
-| Progreso · móvil | [Ver](docs/screenshots/progreso-claro-390.png) | [Ver](docs/screenshots/progreso-oscuro-390.png) |
-| Progreso · escritorio | [Ver](docs/screenshots/progreso-claro-1366.png) | [Ver](docs/screenshots/progreso-oscuro-1366.png) |
-| Formulario · móvil | [Ver](docs/screenshots/formulario-claro-390.png) | [Ver](docs/screenshots/formulario-oscuro-390.png) |
+[Descargar el PDF de capturas](docs/HabitFlow-Capturas.pdf)
 
-### Cómo se calcula el progreso
+### Hoy
+
+**Registro diario en móvil**
+
+| Claro | Oscuro |
+|---|---|
+| <a href="docs/screenshots/hoy-claro-390.png"><img src="docs/screenshots/hoy-claro-390.png" width="230" alt="Registro diario en móvil en tema claro"></a> | <a href="docs/screenshots/hoy-oscuro-390.png"><img src="docs/screenshots/hoy-oscuro-390.png" width="230" alt="Registro diario en móvil en tema oscuro"></a> |
+
+### Hábitos
+
+**Lista de hábitos en móvil**
+
+| Claro | Oscuro |
+|---|---|
+| <a href="docs/screenshots/habitos-claro-390.png"><img src="docs/screenshots/habitos-claro-390.png" width="230" alt="Lista de hábitos en móvil en tema claro"></a> | <a href="docs/screenshots/habitos-oscuro-390.png"><img src="docs/screenshots/habitos-oscuro-390.png" width="230" alt="Lista de hábitos en móvil en tema oscuro"></a> |
+
+**Formulario de creación**
+
+| Claro | Oscuro |
+|---|---|
+| <a href="docs/screenshots/formulario-claro-390.png"><img src="docs/screenshots/formulario-claro-390.png" width="230" alt="Formulario de creación en tema claro"></a> | <a href="docs/screenshots/formulario-oscuro-390.png"><img src="docs/screenshots/formulario-oscuro-390.png" width="230" alt="Formulario de creación en tema oscuro"></a> |
+
+### Progreso
+
+**Resumen y calendario en móvil**
+
+| Claro | Oscuro |
+|---|---|
+| <a href="docs/screenshots/progreso-claro-390.png"><img src="docs/screenshots/progreso-claro-390.png" width="230" alt="Resumen y calendario en móvil en tema claro"></a> | <a href="docs/screenshots/progreso-oscuro-390.png"><img src="docs/screenshots/progreso-oscuro-390.png" width="230" alt="Resumen y calendario en móvil en tema oscuro"></a> |
+
+**Resumen, calendario e historial en escritorio**
+
+| Claro | Oscuro |
+|---|---|
+| <a href="docs/screenshots/progreso-claro-1366.png"><img src="docs/screenshots/progreso-claro-1366.png" width="390" alt="Resumen, calendario e historial en escritorio en tema claro"></a> | <a href="docs/screenshots/progreso-oscuro-1366.png"><img src="docs/screenshots/progreso-oscuro-1366.png" width="390" alt="Resumen, calendario e historial en escritorio en tema oscuro"></a> |
+
+## Cómo se calcula el progreso
 
 - El porcentaje es `100 × completadas / evaluadas`, redondeado al entero más cercano. Cada día programado cerrado aporta una oportunidad. Hoy cuenta si ya se completó.
 - Las metas flexibles se evalúan al cerrar la semana, de lunes a domingo. Una meta de 3 con 2 días completados aporta 2 de 3. Para el resumen mensual, la semana pertenece al mes de su domingo.
